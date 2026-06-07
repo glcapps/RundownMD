@@ -1,0 +1,26 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# JavaScript Sum"
+    },
+    {
+      "id": "cb-0001",
+      "type": "code",
+      "language": "javascript",
+      "source": "const items = [3, 5, 8];\nitems.reduce((sum, value) =\u003E sum \u002B value, 0);",
+      "metadata": {},
+      "outputs": [
+        {
+          "source": "16",
+          "metadata": {
+            "kind": "value",
+            "format": "text",
+            "for": "cb-0001"
+          }
+        }
+      ]
+    }
+  ]
+}

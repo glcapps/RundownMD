@@ -1,0 +1,26 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Nearest Output"
+    },
+    {
+      "id": "cb-0001",
+      "type": "code",
+      "language": "powershell",
+      "source": "Get-Culture | Select-Object -ExpandProperty Name",
+      "metadata": {},
+      "outputs": [
+        {
+          "source": "en-US",
+          "metadata": {
+            "kind": "stdout",
+            "format": "text",
+            "for": "cb-0001"
+          }
+        }
+      ]
+    }
+  ]
+}

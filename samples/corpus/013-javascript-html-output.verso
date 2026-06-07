@@ -1,0 +1,28 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# HTML Output"
+    },
+    {
+      "id": "js-html",
+      "type": "code",
+      "language": "javascript",
+      "source": "\u0060\u003Cul\u003E\u003Cli\u003Eone\u003C/li\u003E\u003Cli\u003Etwo\u003C/li\u003E\u003C/ul\u003E\u0060",
+      "metadata": {
+        "kernel": "node"
+      },
+      "outputs": [
+        {
+          "source": "\u003Cul\u003E\u003Cli\u003Eone\u003C/li\u003E\u003Cli\u003Etwo\u003C/li\u003E\u003C/ul\u003E",
+          "metadata": {
+            "kind": "html",
+            "format": "html",
+            "for": "js-html"
+          }
+        }
+      ]
+    }
+  ]
+}

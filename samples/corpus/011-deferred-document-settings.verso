@@ -1,0 +1,25 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Deferred Reserved Block"
+    },
+    {
+      "id": "cb-0001",
+      "type": "code",
+      "language": "document-settings-yaml",
+      "source": "default_kernel: dotnet\ndefault_run: true",
+      "metadata": {},
+      "outputs": []
+    },
+    {
+      "id": "cb-0002",
+      "type": "code",
+      "language": "csharp",
+      "source": "42",
+      "metadata": {},
+      "outputs": []
+    }
+  ]
+}

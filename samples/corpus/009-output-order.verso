@@ -1,0 +1,44 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Output Order"
+    },
+    {
+      "id": "ordered",
+      "type": "code",
+      "language": "csharp",
+      "source": "Console.WriteLine(\u0022before\u0022);\nConsole.Error.WriteLine(\u0022problem\u0022);\nConsole.WriteLine(\u0022after\u0022);",
+      "metadata": {
+        "kernel": "dotnet"
+      },
+      "outputs": [
+        {
+          "source": "before",
+          "metadata": {
+            "kind": "stdout",
+            "format": "text",
+            "for": "ordered"
+          }
+        },
+        {
+          "source": "problem",
+          "metadata": {
+            "kind": "stderr",
+            "format": "text",
+            "for": "ordered"
+          }
+        },
+        {
+          "source": "after",
+          "metadata": {
+            "kind": "stdout",
+            "format": "text",
+            "for": "ordered"
+          }
+        }
+      ]
+    }
+  ]
+}

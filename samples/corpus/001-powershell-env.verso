@@ -1,0 +1,29 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Environment Check"
+    },
+    {
+      "id": "ps-env",
+      "type": "code",
+      "language": "powershell",
+      "source": "$PSVersionTable.PSVersion.ToString()\nGet-Date -Format \u0022yyyy-MM-dd\u0022",
+      "metadata": {
+        "kernel": "powershell",
+        "role": "setup"
+      },
+      "outputs": [
+        {
+          "source": "7.4.0\n2026-06-06",
+          "metadata": {
+            "kind": "stdout",
+            "format": "text",
+            "for": "ps-env"
+          }
+        }
+      ]
+    }
+  ]
+}

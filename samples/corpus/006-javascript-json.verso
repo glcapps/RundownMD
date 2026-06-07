@@ -1,0 +1,28 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# JavaScript Object"
+    },
+    {
+      "id": "js-json",
+      "type": "code",
+      "language": "javascript",
+      "source": "const order = { id: 42, customer: \u0022Ada\u0022, total: 19.95 };\nJSON.stringify(order, null, 2);",
+      "metadata": {
+        "kernel": "node"
+      },
+      "outputs": [
+        {
+          "source": "{\n  \u0022id\u0022: 42,\n  \u0022customer\u0022: \u0022Ada\u0022,\n  \u0022total\u0022: 19.95\n}",
+          "metadata": {
+            "kind": "value",
+            "format": "json",
+            "for": "js-json"
+          }
+        }
+      ]
+    }
+  ]
+}

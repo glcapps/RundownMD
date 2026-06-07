@@ -1,0 +1,9 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Sample Corpus\n\nThis folder contains mundane Markdown-first notebook samples for converter testing.\n\n- \u0060001-002\u0060: PowerShell basics\n- \u0060003-004\u0060: C# basics\n- \u0060005-006\u0060: JavaScript basics\n- \u0060007\u0060: mixed-language document\n- \u0060008\u0060: unknown settings preservation\n- \u0060009\u0060: output ordering\n- \u0060010\u0060: longer fence emission\n- \u0060011\u0060: deferred \u0060document-settings-yaml\u0060\n- \u0060012\u0060: nearest-preceding output ownership\n- \u0060013\u0060: HTML output payload\n- \u0060014\u0060: dependency metadata\n- \u0060015\u0060: JSON output payload from PowerShell"
+    }
+  ]
+}

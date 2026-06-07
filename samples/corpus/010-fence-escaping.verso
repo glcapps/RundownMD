@@ -1,0 +1,28 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Fence Escaping"
+    },
+    {
+      "id": "fence-demo",
+      "type": "code",
+      "language": "csharp",
+      "source": "var embedded = \u0022\u0060\u0060\u0060\u0022;\nConsole.WriteLine(embedded);",
+      "metadata": {
+        "kernel": "dotnet"
+      },
+      "outputs": [
+        {
+          "source": "\u0060\u0060\u0060",
+          "metadata": {
+            "kind": "stdout",
+            "format": "text",
+            "for": "fence-demo"
+          }
+        }
+      ]
+    }
+  ]
+}

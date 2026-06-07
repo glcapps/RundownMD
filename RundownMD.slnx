@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RundownMD.Cli/RundownMD.Cli.csproj" />
+  <Project Path="RundownMD.Tests/RundownMD.Tests.csproj" />
+  <Project Path="RundownMD/RundownMD.csproj" />
+</Solution>

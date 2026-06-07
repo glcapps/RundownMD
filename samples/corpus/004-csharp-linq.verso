@@ -1,0 +1,30 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Simple Query"
+    },
+    {
+      "id": "cs-linq",
+      "type": "code",
+      "language": "csharp",
+      "source": "var numbers = new[] { 1, 2, 3, 4, 5 };\nvar even = numbers.Where(n =\u003E n % 2 == 0).ToArray();\nstring.Join(\u0022,\u0022, even)",
+      "metadata": {
+        "kernel": "dotnet",
+        "session": "main",
+        "role": "analysis"
+      },
+      "outputs": [
+        {
+          "source": "2,4",
+          "metadata": {
+            "kind": "value",
+            "format": "text",
+            "for": "cs-linq"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Mixed Languages\n\nThis one exercises several ordinary code cells in one document."
+    },
+    {
+      "id": "cb-0001",
+      "type": "code",
+      "language": "powershell",
+      "source": "\u0022alpha\u0022,\u0022beta\u0022,\u0022gamma\u0022 -join \u0022,\u0022",
+      "metadata": {},
+      "outputs": []
+    },
+    {
+      "id": "cb-0002",
+      "type": "code",
+      "language": "csharp",
+      "source": "var today = new DateOnly(2026, 6, 6);\ntoday.DayOfWeek.ToString()",
+      "metadata": {},
+      "outputs": []
+    },
+    {
+      "id": "cb-0003",
+      "type": "code",
+      "language": "javascript",
+      "source": "[\u0022north\u0022, \u0022south\u0022].map(x =\u003E x.toUpperCase()).join(\u0022 | \u0022);",
+      "metadata": {},
+      "outputs": []
+    }
+  ]
+}

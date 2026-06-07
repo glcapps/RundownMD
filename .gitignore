@@ -1,0 +1,6 @@
+/RundownMD.Tests/bin
+/RundownMD.Tests/obj
+/RundownMD/bin
+/RundownMD/obj
+.DS_Store
+/RundownMD.Cli/obj

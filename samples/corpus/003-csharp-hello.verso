@@ -1,0 +1,26 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Hello CSharp"
+    },
+    {
+      "id": "cb-0001",
+      "type": "code",
+      "language": "csharp",
+      "source": "var message = \u0022hello\u0022;\nConsole.WriteLine(message);",
+      "metadata": {},
+      "outputs": [
+        {
+          "source": "hello",
+          "metadata": {
+            "kind": "stdout",
+            "format": "text",
+            "for": "cb-0001"
+          }
+        }
+      ]
+    }
+  ]
+}

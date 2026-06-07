@@ -1,0 +1,43 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Dependency Example"
+    },
+    {
+      "id": "setup",
+      "type": "code",
+      "language": "csharp",
+      "source": "var rows = new[] { 10, 20, 30 };",
+      "metadata": {
+        "kernel": "dotnet",
+        "role": "setup"
+      },
+      "outputs": []
+    },
+    {
+      "id": "compute",
+      "type": "code",
+      "language": "csharp",
+      "source": "rows.Sum()",
+      "metadata": {
+        "kernel": "dotnet",
+        "role": "analysis",
+        "depends": [
+          "setup"
+        ]
+      },
+      "outputs": [
+        {
+          "source": "60",
+          "metadata": {
+            "kind": "value",
+            "format": "text",
+            "for": "compute"
+          }
+        }
+      ]
+    }
+  ]
+}

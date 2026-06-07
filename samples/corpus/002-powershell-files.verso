@@ -1,0 +1,17 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Directory Listing"
+    },
+    {
+      "id": "cb-0001",
+      "type": "code",
+      "language": "powershell",
+      "source": "Get-ChildItem -Name | Sort-Object",
+      "metadata": {},
+      "outputs": []
+    }
+  ]
+}

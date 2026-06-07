@@ -1,0 +1,30 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Demo"
+    },
+    {
+      "id": "setup",
+      "type": "code",
+      "language": "csharp",
+      "source": "Console.WriteLine(\u0022hello\u0022);",
+      "metadata": {
+        "kernel": "dotnet",
+        "edit": false,
+        "lockedSourceHash": "E3FD489FDA0A4883D6492BDE623220A9F46564B92A8DF906F2D4F6E2F6036E2B"
+      },
+      "outputs": [
+        {
+          "source": "hello",
+          "metadata": {
+            "kind": "stdout",
+            "format": "text",
+            "for": "setup"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# Unknown Fields"
+    },
+    {
+      "id": "ps-custom",
+      "type": "code",
+      "language": "powershell",
+      "source": "\u0022done\u0022",
+      "metadata": {
+        "kernel": "powershell",
+        "edit": false,
+        "x-display": {
+          "tone": "quiet",
+          "priority": "low"
+        },
+        "tags": [
+          "smoke",
+          "mundane"
+        ],
+        "lockedSourceHash": "58BF5B5478E5D1FB7441DAEFF9FD1ED60A4AD5FBFABC64715CD8608F3F59F6DA"
+      },
+      "outputs": []
+    }
+  ]
+}

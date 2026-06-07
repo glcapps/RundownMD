@@ -1,0 +1,28 @@
+﻿{
+  "metadata": {},
+  "cells": [
+    {
+      "type": "markdown",
+      "source": "# PowerShell Json"
+    },
+    {
+      "id": "ps-json",
+      "type": "code",
+      "language": "powershell",
+      "source": "@{\n    Name = \u0022sam\u0022\n    Count = 3\n} | ConvertTo-Json",
+      "metadata": {
+        "kernel": "powershell"
+      },
+      "outputs": [
+        {
+          "source": "{\n  \u0022Name\u0022: \u0022sam\u0022,\n  \u0022Count\u0022: 3\n}",
+          "metadata": {
+            "kind": "value",
+            "format": "json",
+            "for": "ps-json"
+          }
+        }
+      ]
+    }
+  ]
+}
